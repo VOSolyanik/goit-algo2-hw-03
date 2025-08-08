@@ -1,0 +1,2 @@
+BTrees==6.1
+networkx==3.5
